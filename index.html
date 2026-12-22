@@ -48,6 +48,8 @@ nav a:hover{color:var(--ink)}
 .btn:hover{transform:translateY(-1px)}
 
 section{padding:56px 0 8px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:18px 0}
+.vids video{width:100%;border-radius:10px;background:#000;display:block}
 .lead{color:var(--muted)}
 
 /* explorer */
@@ -131,7 +133,7 @@ footer{padding:48px 0 60px;color:var(--muted);font-family:var(--sans);font-size:
     <h1>Arm Action Spaces for Learning to Catch</h1>
     <p class="lede">A controlled comparison of eight arm action spaces for catching objects in flight with a manipulator and a dexterous hand, trained with reinforcement learning in simulation.</p>
         <div class="actions">
-      <a class="btn primary" href="https://huggingface.co/spaces/anshi13110/catching-action-spaces">Videos on Hugging Face</a>
+      <a class="btn primary" href="#videos">Videos</a>
     </div>
   </header>
 
@@ -186,7 +188,11 @@ footer{padding:48px 0 60px;color:var(--muted);font-family:var(--sans);font-size:
 
   <section id="videos">
     <h2>Videos</h2>
-    <p>Rollouts of trained policies for every action space, with the Mobile Base and the Fixed Base, are on the <a href="https://huggingface.co/spaces/anshi13110/catching-action-spaces">Hugging Face Space</a>. Each run loads the final trained policy (checkpoint) of the chosen action space and seed and simulates it live in the same MuJoCo environment used for training and evaluation.</p>
+    <div class="vids">
+      <figure><video src="videos/impedance_medium_mobile.mp4" controls muted loop playsinline preload="metadata"></video><figcaption>Impedance, medium stiffness, Mobile Base</figcaption></figure>
+      <figure><video src="videos/impedance_medium_fixed.mp4" controls muted loop playsinline preload="metadata"></video><figcaption>Impedance, medium stiffness, Fixed Base</figcaption></figure>
+    </div>
+    <p>Only these two are shown here. Rollouts of trained policies for every action space, with the Mobile Base and the Fixed Base, are on the <a href="https://huggingface.co/spaces/anshi13110/catching-action-spaces">Hugging Face Space</a>. Each run loads the final trained policy (checkpoint) of the chosen action space and seed and simulates it live in the same MuJoCo environment used for training and evaluation. A run on the Space can take about 2 to 10 minutes.</p>
   </section>
 
   <section id="code">

@@ -2,7 +2,7 @@
 
 A controlled study of how the arm action space affects reinforcement learning for catching objects in flight with a manipulator and a dexterous hand.
 
-**[Project page](https://anshitasinghas98-cpu.github.io/catching-action-spaces/)** | **[Videos](https://huggingface.co/spaces/anshi13110/catching-action-spaces)**
+**[Project page](https://anshitasinghas98-cpu.github.io/catching-action-spaces/)** | **[Videos](#videos)**
 
 ## Overview
 
@@ -50,35 +50,14 @@ In addition, six Group A policies of joint position with fixed gains were traine
 
 Selected results are shown on the [project page](https://anshitasinghas98-cpu.github.io/catching-action-spaces/). The full results and the data will be released upon publication.
 
-## Names in the code
-
-The code uses short names. This table maps them to the terms used above.
-
-| In the code | Meaning |
-|---|---|
-| `setting="B"` | Mobile Base (Groups A and C) |
-| `setting="C"` | Fixed Base (Group B); the base velocity command is set to zero |
-| `runs/`, `runs_tv/` | Group A (`runs_tv/`: joint torque) |
-| `runs_fbm/` | Group B |
-| `runs_lc/` | Group C (PPO and TD-MPC2) |
-| `runs_joint_obs/` | Group A, joint position with fixed gains, with arm joint angles and velocities observed |
-| `ee` | End-effector position |
-| `joint` | Joint position, fixed gains |
-| `jvi` | Joint position, variable gains |
-| `torque` | Joint torque |
-| `implow`, `imp`, `imphigh` | Impedance, low / medium / high stiffness |
-| `vi` | Variable impedance |
-| `study_stage=1` / `study_stage=2` | Tracking stage / catching stage |
-| `self.stage = "tracking"` / `"grasping"` (Catch It!) | Inside the catching stage: before / after the hand first comes within 0.25 m of the object |
-| `restitution="0.1"`, `"0.4"`, `"0.7"` | Restitution levels 0.10, 0.39, 0.66 (measured) |
-| `restitution="default"` | Original Catch It! contact parameters |
-| `extra_latency=k` | k added policy steps of action delay (0 in training) |
-| `STUDY_EE_MOVE_SCALE` | Position step of speed-matched end-effector position |
-| `STUDY_FIX_MASS=1` | Corrected object dynamics |
-
 ## Videos
 
-Videos of the trained policies: [Hugging Face Space](https://huggingface.co/spaces/anshi13110/catching-action-spaces). Each run loads the final trained policy (checkpoint) of the chosen action space and seed and simulates it live in the same MuJoCo environment used for training and evaluation.
+Videos of the trained policies:
+
+- Impedance, medium stiffness, Mobile Base: [▶ Watch video](videos/impedance_medium_mobile.mp4)
+- Impedance, medium stiffness, Fixed Base: [▶ Watch video](videos/impedance_medium_fixed.mp4)
+
+Only these two are shown here. Videos of all policies: [Hugging Face Space](https://huggingface.co/spaces/anshi13110/catching-action-spaces). Each run loads the final trained policy (checkpoint) of the chosen action space and seed and simulates it live in the same MuJoCo environment used for training and evaluation. A run on the Space can take about 2 to 10 minutes.
 
 ## Code
 
