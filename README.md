@@ -54,8 +54,8 @@ Selected results are shown on the [project page](https://anshitasinghas98-cpu.gi
 
 Videos of the trained policies:
 
-- Impedance, medium stiffness, Mobile Base: [▶ Watch video](videos/impedance_medium_mobile.mp4)
-- Impedance, medium stiffness, Fixed Base: [▶ Watch video](videos/impedance_medium_fixed.mp4)
+- Impedance, medium stiffness, Mobile Base: [▶ Watch video](videos/Impedance_medium_mobile_1.mp4)
+- Impedance, medium stiffness, Fixed Base: [▶ Watch video](videos/Impedance_medium_fixed_1.mp4)
 
 Only these two are shown here. Videos of all policies: [Hugging Face Space](https://huggingface.co/spaces/anshi13110/catching-action-spaces). Each run loads the final trained policy (checkpoint) of the chosen action space and seed and simulates it live in the same MuJoCo environment used for training and evaluation. A run on the Space can take about 2 to 10 minutes.
 
